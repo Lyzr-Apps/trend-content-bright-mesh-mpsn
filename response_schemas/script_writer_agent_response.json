@@ -1,0 +1,56 @@
+{
+  "agent_name": "Script Writer Agent",
+  "agent_id": "699879c83b5c6c0ee55ea2d9",
+  "description": "Takes research brief and generates educational/informative social media posts and video scripts. Produces 2-3 social post variations and 1 video script per angle.",
+  "agent_type": "json",
+  "accessor": "result",
+  "response_schema": {
+    "content": {
+      "topic": "string",
+      "angles": [
+        {
+          "angle_title": "string",
+          "social_posts": [
+            {
+              "variation": "string",
+              "text": "string",
+              "character_count": "number"
+            }
+          ],
+          "video_script": {
+            "hook": "string",
+            "body": "string",
+            "cta": "string"
+          }
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "content": {
+      "topic": "AI productivity tools",
+      "angles": [
+        {
+          "angle_title": "AI Agents replacing SaaS workflows",
+          "social_posts": [
+            {
+              "variation": "A",
+              "text": "Stop paying for 10 SaaS tools. One AI agent can do it all. Here's the 3-step framework I used to automate my entire workflow. #AI #Productivity",
+              "character_count": 148
+            },
+            {
+              "variation": "B",
+              "text": "I replaced Zapier, Notion, and 3 other tools with a single AI agent. Saved $200/mo and 10hrs/week. Thread on how you can too. #AIAgents",
+              "character_count": 142
+            }
+          ],
+          "video_script": {
+            "hook": "What if I told you that one AI agent could replace your entire SaaS stack? I tested it for 30 days and the results blew my mind.",
+            "body": "Here's what happened. I took my 5 most-used tools - project management, email automation, content scheduling, data analysis, and note-taking - and built one AI agent to handle all of them. In week one, it handled 80% of tasks. By week four, it was running my entire workflow autonomously.",
+            "cta": "Want the exact blueprint I used? Follow me and drop 'AGENT' in the comments. I'll send you the full setup guide."
+          }
+        }
+      ]
+    }
+  }
+}

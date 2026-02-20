@@ -1,0 +1,56 @@
+{
+  "agent_name": "Content Team Manager",
+  "agent_id": "699879e54f3283889d70aaae",
+  "description": "Coordinates the research and writing sub-agents, routes the user's topic to the researcher, passes findings to the writer, and aggregates final drafted content (social posts and video scripts) for user review.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "topic": "string",
+      "research_summary": "string",
+      "angles": [
+        {
+          "angle_title": "string",
+          "trending_reason": "string",
+          "social_posts": [
+            {
+              "variation": "string",
+              "text": "string",
+              "character_count": "number"
+            }
+          ],
+          "video_script": {
+            "hook": "string",
+            "body": "string",
+            "cta": "string"
+          }
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "topic": "sample string",
+      "research_summary": "sample string",
+      "angles": [
+        {
+          "angle_title": "sample string",
+          "trending_reason": "sample string",
+          "social_posts": [
+            {
+              "variation": "sample string",
+              "text": "sample string",
+              "character_count": 0
+            }
+          ],
+          "video_script": {
+            "hook": "sample string",
+            "body": "sample string",
+            "cta": "sample string"
+          }
+        }
+      ]
+    }
+  }
+}

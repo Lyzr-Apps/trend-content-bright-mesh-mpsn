@@ -1,0 +1,24 @@
+{
+  "agent_name": "Post Scheduler Agent",
+  "agent_id": "699879e63b5c6c0ee55ea2e1",
+  "description": "Takes user-approved content and publishes it to Twitter. Handles tweet creation with proper formatting and character limits.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "posting_result": {
+      "status": "string",
+      "tweet_text": "string",
+      "tweet_url": "string",
+      "message": "string"
+    }
+  },
+  "example_response": {
+    "posting_result": {
+      "status": "sample string",
+      "tweet_text": "sample string",
+      "tweet_url": "sample string",
+      "message": "sample string"
+    }
+  }
+}

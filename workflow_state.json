@@ -1,0 +1,31 @@
+{
+  "agents": {
+    "content_team_manager": {
+      "agent_id": "699879e54f3283889d70aaae",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "managed_agents": ["699879c8c32baa328efdb3c4", "699879c83b5c6c0ee55ea2d9"]
+    },
+    "trend_research_agent": {
+      "agent_id": "699879c8c32baa328efdb3c4",
+      "type": "sub-agent",
+      "model": "sonar-pro",
+      "provider": "Perplexity"
+    },
+    "script_writer_agent": {
+      "agent_id": "699879c83b5c6c0ee55ea2d9",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI"
+    },
+    "post_scheduler_agent": {
+      "agent_id": "699879e63b5c6c0ee55ea2e1",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "tools": ["TWITTER_CREATION_OF_A_POST", "TWITTER_USER_LOOKUP_ME"]
+    }
+  },
+  "workflow": "manager-subagent-hybrid"
+}

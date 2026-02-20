@@ -1,0 +1,37 @@
+{
+  "agent_name": "Trend Research Agent",
+  "agent_id": "699879c8c32baa328efdb3c4",
+  "description": "Searches the web for trending topics, audience interests, popular angles, and competitor content related to the user's niche. Returns structured research brief with 3-5 content angles.",
+  "agent_type": "json",
+  "accessor": "result",
+  "response_schema": {
+    "research_brief": {
+      "topic": "string",
+      "angles": [
+        {
+          "angle_title": "string",
+          "trending_reason": "string",
+          "audience_interest": "string",
+          "suggested_hooks": ["string"]
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "research_brief": {
+      "topic": "AI productivity tools",
+      "angles": [
+        {
+          "angle_title": "AI Agents replacing SaaS workflows",
+          "trending_reason": "Major tech companies releasing autonomous agent frameworks in 2025",
+          "audience_interest": "Professionals want to automate repetitive tasks and save time",
+          "suggested_hooks": [
+            "Your SaaS stack is about to become obsolete. Here's why.",
+            "I replaced 5 tools with one AI agent. The results were shocking.",
+            "The AI agent revolution is here - are you ready?"
+          ]
+        }
+      ]
+    }
+  }
+}
